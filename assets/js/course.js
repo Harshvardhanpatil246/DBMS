@@ -19,7 +19,7 @@ const COURSE = {
     ]},
     { id: 'sql-essentials', title: 'SQL Essentials', icon: '🧮', lessons: [
       { n: 8, id: 'sql-ddl', title: 'SQL DDL: CREATE, ALTER, DROP, TRUNCATE', priority: 'must', keys: 'delete vs truncate vs drop data types char varchar' },
-      { n: 9, id: 'select-where', title: 'SELECT, WHERE, ORDER BY, DISTINCT, LIKE, IN, BETWEEN', priority: 'must', keys: 'query filter sort wildcard alias' },
+      { n: 9, id: 'select-where', title: 'SELECT, WHERE, ORDER BY, DISTINCT, LIKE, IN, BETWEEN', priority: 'must', ready: true, q: 67, keys: 'query filter sort wildcard alias' },
       { n: 10, id: 'null-values', title: 'NULL Values and Three-Valued Logic', priority: 'imp', keys: 'is null coalesce unknown' },
       { n: 11, id: 'group-by-having', title: 'Aggregates, GROUP BY and HAVING', priority: 'must', keys: 'count sum avg where vs having order of execution' },
       { n: 12, id: 'insert-update-delete', title: 'INSERT, UPDATE, DELETE', priority: 'must', keys: 'dml modify rows' },

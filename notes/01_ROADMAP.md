@@ -36,12 +36,12 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 GATE / Govt
 | | **Module 2: Relational Model** | | |
 | 05 | Relational Model: Tables, Tuples, Attributes, Domains | 🔴 | ✅ Ready |
 | 06 | Keys: Super, Candidate, Primary, Alternate, Composite | 🔴 | ✅ Ready |
-| 07 | Foreign Keys and Integrity Constraints | 🔴 | ⬜ |
+| 07 | Foreign Keys and Integrity Constraints | 🔴 | 🚧 Draft (not yet tested) |
 | | **Module 3: SQL Essentials** | | |
-| 08 | SQL DDL: CREATE, ALTER, DROP, TRUNCATE | 🔴 | ⬜ |
-| 09 | SELECT, WHERE, ORDER BY, DISTINCT, LIKE, IN, BETWEEN | 🔴 | ⬜ |
-| 10 | NULL Values and Three-Valued Logic | 🟡 | ⬜ |
-| 11 | Aggregates, GROUP BY and HAVING | 🔴 | ⬜ |
+| 08 | SQL DDL: CREATE, ALTER, DROP, TRUNCATE | 🔴 | 🚧 Draft (not yet tested) |
+| 09 | SELECT, WHERE, ORDER BY, DISTINCT, LIKE, IN, BETWEEN | 🔴 | ✅ Ready |
+| 10 | NULL Values and Three-Valued Logic | 🟡 | 🚧 Draft (not yet tested) |
+| 11 | Aggregates, GROUP BY and HAVING | 🔴 | 🚧 Draft (not yet tested) |
 | 12 | INSERT, UPDATE, DELETE | 🔴 | ⬜ |
 | | **Module 4: Joins and Subqueries** | | |
 | 13 | Joins: INNER, LEFT, RIGHT, FULL OUTER | 🔴 | ⬜ |
