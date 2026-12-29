@@ -30,13 +30,13 @@ function renderBank(rootEl, bank, storeKey, lessonId) {
           : `<a href="#/learn/${lessonId}/${q.step || 1}">▶ Watch step ${q.step || 1}</a>`;
         let body = '';
         if (q.type === 'w') body = `<textarea placeholder="Write your answer here first…"></textarea><button class="check">Show model answer</button>`;
-        if (q.type === 'mcq') body = `<div class="opts">${q.opts.map((o, k) => `<button data-k="${k}">(${'abcd'[k]}) ${ex(o)}</button>`).join('')}</div>`;
+        if (q.type === 'mcq') body = `<div class="opts">${q.opts.map((o, k) => `<button data-k="${k}">(${'abcde'[k]}) ${ex(o)}</button>`).join('')}</div>`;
         if (q.type === 'tf') body = `<div class="opts tf"><button data-k="true">True</button><button data-k="false">False</button></div>`;
         return `<div class="bank-q" id="${id}" data-type="${q.type}">
           <div class="qhead"><b>Q${n}.</b> <span class="pill pill--${cls}">${label}</span> <span class="qwatch">${watch}</span></div>
           <p class="qtext">${md(q.q)}</p>${q.src ? `<p class="qsrc">Source: ${md(q.src)}</p>` : ''}
           ${body}
-          <div class="feedback">${q.type === 'w' ? '<b>Model answer:</b> ' : ''}${q.type === 'mcq' ? `<b>Answer: (${'abcd'[q.ans]}) ${ex(q.opts[q.ans])}.</b> ` : ''}${q.type === 'tf' ? `<b>Answer: ${q.ans ? 'True' : 'False'}.</b> ` : ''}${md(q.a)}</div>
+          <div class="feedback">${q.type === 'w' ? '<b>Model answer:</b> ' : ''}${q.type === 'mcq' ? `<b>Answer: (${'abcde'[q.ans]}) ${ex(q.opts[q.ans])}.</b> ` : ''}${q.type === 'tf' ? `<b>Answer: ${q.ans ? 'True' : 'False'}.</b> ` : ''}${md(q.a)}</div>
         </div>`;
       }).join('')}
     </section>`).join('');

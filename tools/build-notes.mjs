@@ -61,7 +61,7 @@ function build(meta) {
     let n = 0;
     B.sections.forEach(sec => {
       pr += `## ${sec.title}\n\n`;
-      sec.qs.forEach(q => { n++; pr += `${n}. ${q.q}${q.src ? ` _(Source: ${q.src})_` : ''}\n${q.opts ? q.opts.map((o, i) => `   (${'abcd'[i]}) ${o}`).join('\n') + '\n' : ''}${q.type === 'tf' ? '   (True / False)\n' : ''}`; });
+      sec.qs.forEach(q => { n++; pr += `${n}. ${q.q}${q.src ? ` _(Source: ${q.src})_` : ''}\n${q.opts ? q.opts.map((o, i) => `   (${'abcde'[i]}) ${o}`).join('\n') + '\n' : ''}${q.type === 'tf' ? '   (True / False)\n' : ''}`; });
       pr += '\n';
     });
   }

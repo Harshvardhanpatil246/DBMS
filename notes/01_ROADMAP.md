@@ -32,9 +32,9 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 GATE / Govt
 | 01 | Data, Database and DBMS | 🔴 | ✅ Ready |
 | 02 | Three-Schema Architecture and Data Independence | 🔴 | ⬜ |
 | 03 | Database Languages: DDL, DML, DCL, TCL | 🔴 | ⬜ |
-| 04 | Data Models, Types of DBMS and 1/2/3-Tier Architecture | 🟡 | ⬜ |
+| 04 | Data Models, Types of DBMS and 1/2/3-Tier Architecture | 🟡 | ✅ Ready |
 | | **Module 2: Relational Model** | | |
-| 05 | Relational Model: Tables, Tuples, Attributes, Domains | 🔴 | ⬜ |
+| 05 | Relational Model: Tables, Tuples, Attributes, Domains | 🔴 | ✅ Ready |
 | 06 | Keys: Super, Candidate, Primary, Alternate, Composite | 🔴 | ⬜ |
 | 07 | Foreign Keys and Integrity Constraints | 🔴 | ⬜ |
 | | **Module 3: SQL Essentials** | | |

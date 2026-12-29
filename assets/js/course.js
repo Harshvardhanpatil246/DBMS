@@ -10,10 +10,10 @@ const COURSE = {
       { n: 1, id: 'what-is-a-dbms', title: 'Data, Database and DBMS', priority: 'must', ready: true, q: 51, keys: 'file system advantages rdbms introduction' },
       { n: 2, id: 'three-schema-architecture', title: 'Three-Schema Architecture and Data Independence', priority: 'must', keys: 'levels of abstraction schema instance view conceptual physical' },
       { n: 3, id: 'database-languages', title: 'Database Languages: DDL, DML, DCL, TCL', priority: 'must', keys: 'commands sql types' },
-      { n: 4, id: 'data-models-architecture', title: 'Data Models, Types of DBMS and 1/2/3-Tier Architecture', priority: 'imp', keys: 'hierarchical network relational client server dba users' },
+      { n: 4, id: 'data-models-architecture', title: 'Data Models, Types of DBMS and 1/2/3-Tier Architecture', priority: 'imp', ready: true, q: 62, keys: 'hierarchical network relational client server dba users' },
     ]},
     { id: 'relational', title: 'Relational Model', icon: '🔑', lessons: [
-      { n: 5, id: 'relational-model', title: 'Relational Model: Tables, Tuples, Attributes, Domains', priority: 'must', keys: 'relation degree cardinality schema' },
+      { n: 5, id: 'relational-model', title: 'Relational Model: Tables, Tuples, Attributes, Domains', priority: 'must', ready: true, q: 66, keys: 'relation degree cardinality schema' },
       { n: 6, id: 'keys', title: 'Keys: Super, Candidate, Primary, Alternate, Composite', priority: 'must', keys: 'unique key superkey' },
       { n: 7, id: 'integrity-constraints', title: 'Foreign Keys and Integrity Constraints', priority: 'must', keys: 'referential integrity cascade set null not null check default' },
     ]},

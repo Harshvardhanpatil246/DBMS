@@ -108,6 +108,7 @@ DBMS.bank('primary-foreign-keys', { intro: '<p>optional HTML: what was found in 
     { type: 'tf', tag: 'new', step: 3, q: '…', ans: false, a: 'Why.' } ] } ] });
 ```
 - **50–70 questions per lesson** (fewer for small topics), most-asked first. Sections: A most asked (verified) · B concepts · C SQL / scenario · D differences · E PYQs & MCQs (govt + GATE) · F true/false (misconceptions).
+- MCQs may have 4 or 5 options (`opts`); IBPS SO papers use 5.
 - Every `verified` and `pyq` question has a real `src`. Every numerical answer is checked by a script.
 - `step` must point to the step that explains it.
 
