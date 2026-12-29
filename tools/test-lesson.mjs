@@ -8,7 +8,7 @@
  * gate work and progress survives a reload. With shotDir, saves one PNG of the stage per step (final frame).
  * The browser profile is created in the system temp folder and deleted at the end (it can grow to hundreds of MB).
  */
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve, dirname } from 'node:path';
@@ -31,7 +31,15 @@ let ws, id_ = 0; const pending = {};
 const send = (method, params = {}) => new Promise(r => { const i = ++id_; pending[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
 const ev = async expr => { const r = await send('Runtime.evaluate', { expression: expr, returnByValue: true, awaitPromise: true }); return r.result?.value; };
 const waitFor = async (expr, ms = 30000) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { try { if (await ev(expr)) return true; } catch {} await sleep(250); } return false; };
-const finish = code => { try { ws && ws.close(); } catch {} proc.kill(); setTimeout(() => { try { rmSync(prof, { recursive: true, force: true }); } catch {} process.exit(code); }, 1500); };
+// Close the whole Edge process tree (Edge starts helper processes), then delete the temporary profile.
+const killTree = () => { try { if (process.platform === 'win32') spawnSync('taskkill', ['/PID', String(proc.pid), '/T', '/F'], { stdio: 'ignore' }); else proc.kill('SIGKILL'); } catch {} };
+const finish = code => {
+  try { ws && ws.close(); } catch {}
+  killTree();
+  let tries = 0;
+  const clean = () => { try { rmSync(prof, { recursive: true, force: true }); } catch {} if (existsSync(prof) && ++tries < 10) return setTimeout(clean, 500); process.exit(code); };
+  setTimeout(clean, 800);
+};
 
 try {
   let targets;

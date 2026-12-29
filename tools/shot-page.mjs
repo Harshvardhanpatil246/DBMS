@@ -4,7 +4,7 @@
  * (Give the route WITHOUT "#/": Git Bash rewrites arguments that contain "/learn/..." into Windows paths.)
  * The browser profile is created in the temp folder and deleted afterwards.
  */
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve, dirname } from 'node:path';
@@ -38,9 +38,15 @@ await sleep(400);
 await send('Page.navigate', { url });
 await sleep(2500);
 await ev(`(async () => { for (let i = 0; i < 80; i++) { if (typeof P === 'undefined' || !P.l || P.stepDone) break; await new Promise(r => setTimeout(r, 100)); } })()`);
+// Playground: wait until SQLite (sql.js, loaded from the CDN) is ready and any query has run
+await ev(`(async () => { if (!location.hash.startsWith('#/playground')) return; for (let i = 0; i < 150; i++) { if (typeof PG !== 'undefined' && PG.db) break; await new Promise(r => setTimeout(r, 200)); } await new Promise(r => setTimeout(r, 600)); })()`);
+await ev(`document.fonts ? document.fonts.ready.then(() => 1) : 1`);
 await sleep(900);
 const shot = await send('Page.captureScreenshot', { format: 'png' });
 writeFileSync(out, Buffer.from(shot.data, 'base64'));
 console.log('saved', out);
-ws.close(); proc.kill();
-setTimeout(() => { try { rmSync(prof, { recursive: true, force: true }); } catch {} process.exit(0); }, 1200);
+ws.close();
+try { if (process.platform === 'win32') spawnSync('taskkill', ['/PID', String(proc.pid), '/T', '/F'], { stdio: 'ignore' }); else proc.kill('SIGKILL'); } catch {}
+let tries = 0;
+const clean = () => { try { rmSync(prof, { recursive: true, force: true }); } catch {} if (existsSync(prof) && ++tries < 10) return setTimeout(clean, 500); process.exit(0); };
+setTimeout(clean, 800);

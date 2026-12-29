@@ -187,6 +187,8 @@ a.toc-lesson:hover { background: var(--surface-2); color: var(--ink); text-decor
 .stepper__step.is-current { border-color: var(--accent); color: var(--ink); background: var(--accent-wash); }
 .stepper__step.is-current .stepper__num { background: var(--accent); color: #04211e; }
 .stepper__step:not(.is-current) .stepper__title { max-width: 110px; overflow: hidden; text-overflow: ellipsis; }
+.stepper { scrollbar-width: thin; }
+@media (max-width: 1750px) { .stepper__step:not(.is-current) .stepper__title { display: none; } .stepper__step:not(.is-current) { padding-right: 5px; } }
 .lessonbar__nav { display: flex; gap: 8px; }
 .btn { display: inline-flex; align-items: center; gap: 6px; border-radius: 11px; padding: 8px 16px; font-weight: 700; font-size: 14px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); }
 .btn:hover { text-decoration: none; border-color: var(--accent); }

@@ -30,12 +30,12 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 GATE / Govt
 |---|---|---|---|
 | | **Module 1: Foundations** | | |
 | 01 | Data, Database and DBMS | 🔴 | ✅ Ready |
-| 02 | Three-Schema Architecture and Data Independence | 🔴 | ⬜ |
-| 03 | Database Languages: DDL, DML, DCL, TCL | 🔴 | ⬜ |
+| 02 | Three-Schema Architecture and Data Independence | 🔴 | ✅ Ready |
+| 03 | Database Languages: DDL, DML, DCL, TCL | 🔴 | ✅ Ready |
 | 04 | Data Models, Types of DBMS and 1/2/3-Tier Architecture | 🟡 | ✅ Ready |
 | | **Module 2: Relational Model** | | |
 | 05 | Relational Model: Tables, Tuples, Attributes, Domains | 🔴 | ✅ Ready |
-| 06 | Keys: Super, Candidate, Primary, Alternate, Composite | 🔴 | ⬜ |
+| 06 | Keys: Super, Candidate, Primary, Alternate, Composite | 🔴 | ✅ Ready |
 | 07 | Foreign Keys and Integrity Constraints | 🔴 | ⬜ |
 | | **Module 3: SQL Essentials** | | |
 | 08 | SQL DDL: CREATE, ALTER, DROP, TRUNCATE | 🔴 | ⬜ |

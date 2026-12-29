@@ -401,3 +401,5 @@ document.querySelector('.scrim').onclick = () => document.body.classList.remove(
 syncThemeBtn();
 setupVoice();
 route();
+// Tag boxes are measured when drawn; if the web font arrives later, measure them again.
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (P.stage && !P.stage.dead) P.stage.refit(); });
