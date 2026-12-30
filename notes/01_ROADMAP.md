@@ -44,7 +44,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 GATE / Govt
 | 11 | Aggregates, GROUP BY and HAVING | 🔴 | ✅ Ready |
 | 12 | INSERT, UPDATE, DELETE | 🔴 | ✅ Ready |
 | | **Module 4: Joins and Subqueries** | | |
-| 13 | Joins: INNER, LEFT, RIGHT, FULL OUTER | 🔴 | ⬜ |
+| 13 | Joins: INNER, LEFT, RIGHT, FULL OUTER | 🔴 | ✅ Ready |
 | 14 | Self, Cross and Natural Joins, and Set Operations | 🟡 | ⬜ |
 | 15 | Subqueries: Nested, Correlated, EXISTS, ANY, ALL | 🔴 | ⬜ |
 | 16 | Classic SQL Interview Queries | 🔴 | ⬜ |

@@ -25,7 +25,7 @@ const COURSE = {
       { n: 12, id: 'insert-update-delete', title: 'INSERT, UPDATE, DELETE', priority: 'must', ready: true, q: 70, keys: 'dml modify rows' },
     ]},
     { id: 'joins-subqueries', title: 'Joins and Subqueries', icon: '🔗', lessons: [
-      { n: 13, id: 'joins', title: 'Joins: INNER, LEFT, RIGHT, FULL OUTER', priority: 'must', keys: 'outer join inner join' },
+      { n: 13, id: 'joins', title: 'Joins: INNER, LEFT, RIGHT, FULL OUTER', priority: 'must', ready: true, q: 70, keys: 'outer join inner join' },
       { n: 14, id: 'self-cross-set-ops', title: 'Self, Cross and Natural Joins, and Set Operations', priority: 'imp', keys: 'union union all intersect except minus cartesian' },
       { n: 15, id: 'subqueries', title: 'Subqueries: Nested, Correlated, EXISTS, ANY, ALL', priority: 'must', keys: 'in exists cte with clause' },
       { n: 16, id: 'classic-sql-queries', title: 'Classic SQL Interview Queries', priority: 'must', keys: 'second highest salary nth duplicates top n' },
