@@ -45,7 +45,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 GATE / Govt
 | 12 | INSERT, UPDATE, DELETE | 🔴 | ✅ Ready |
 | | **Module 4: Joins and Subqueries** | | |
 | 13 | Joins: INNER, LEFT, RIGHT, FULL OUTER | 🔴 | ✅ Ready |
-| 14 | Self, Cross and Natural Joins, and Set Operations | 🟡 | ⬜ |
+| 14 | Self, Cross and Natural Joins, and Set Operations | 🟡 | ✅ Ready |
 | 15 | Subqueries: Nested, Correlated, EXISTS, ANY, ALL | 🔴 | ⬜ |
 | 16 | Classic SQL Interview Queries | 🔴 | ⬜ |
 | | **Module 5: Advanced SQL** | | |
