@@ -22,7 +22,7 @@ const COURSE = {
       { n: 9, id: 'select-where', title: 'SELECT, WHERE, ORDER BY, DISTINCT, LIKE, IN, BETWEEN', priority: 'must', ready: true, q: 67, keys: 'query filter sort wildcard alias' },
       { n: 10, id: 'null-values', title: 'NULL Values and Three-Valued Logic', priority: 'imp', ready: true, q: 66, keys: 'is null coalesce unknown' },
       { n: 11, id: 'group-by-having', title: 'Aggregates, GROUP BY and HAVING', priority: 'must', ready: true, q: 70, keys: 'count sum avg where vs having order of execution' },
-      { n: 12, id: 'insert-update-delete', title: 'INSERT, UPDATE, DELETE', priority: 'must', keys: 'dml modify rows' },
+      { n: 12, id: 'insert-update-delete', title: 'INSERT, UPDATE, DELETE', priority: 'must', ready: true, q: 70, keys: 'dml modify rows' },
     ]},
     { id: 'joins-subqueries', title: 'Joins and Subqueries', icon: '🔗', lessons: [
       { n: 13, id: 'joins', title: 'Joins: INNER, LEFT, RIGHT, FULL OUTER', priority: 'must', keys: 'outer join inner join' },

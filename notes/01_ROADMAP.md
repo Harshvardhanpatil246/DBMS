@@ -42,7 +42,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 GATE / Govt
 | 09 | SELECT, WHERE, ORDER BY, DISTINCT, LIKE, IN, BETWEEN | 🔴 | ✅ Ready |
 | 10 | NULL Values and Three-Valued Logic | 🟡 | ✅ Ready |
 | 11 | Aggregates, GROUP BY and HAVING | 🔴 | ✅ Ready |
-| 12 | INSERT, UPDATE, DELETE | 🔴 | ⬜ |
+| 12 | INSERT, UPDATE, DELETE | 🔴 | ✅ Ready |
 | | **Module 4: Joins and Subqueries** | | |
 | 13 | Joins: INNER, LEFT, RIGHT, FULL OUTER | 🔴 | ⬜ |
 | 14 | Self, Cross and Natural Joins, and Set Operations | 🟡 | ⬜ |
