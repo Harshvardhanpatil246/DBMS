@@ -35,8 +35,11 @@ const DBMS_SAY = [
   [/\bAVG\b/g, 'average'], [/COUNT\(\*\)/g, 'count star'],
   [/\b2PL\b/g, 'two-phase locking'], [/\bJSON\b/g, 'jason'],
   [/\bSQLite\b/g, 'S Q L lite'],
+  [/\bSUM\b/g, 'sum'], [/\bMIN\b/g, 'min'], [/\bMAX\b/g, 'max'], [/\bIT\b/g, 'I T'], [/\bNULLs\b/g, 'NULL values'],
+  [/\bVARCHAR2\b/g, 'var char 2'], [/\bN?VARCHAR\b/g, m => (m[0] === 'N' ? 'N ' : '') + 'var char'], [/\bInnoDB\b/g, 'inno D B'],
+  [/\bNVL2\b/g, 'N V L 2'], [/\bNVL\b/g, 'N V L'], [/\bIFNULL\b/g, 'if null'], [/\bISNULL\b/g, 'is null'], [/\bNULLIF\b/g, 'null if'],
   [/\bAS\b/g, 'as'], [/\bDESC\b/g, 'descending'], [/\bASC\b/g, 'ascending'], [/\bILIKE\b/g, 'I like'], [/\b(IBPS|SBI) SO\b/g, (m, x) => x.split('').join(' ') + ' S O'], [/\bANSI[-/ ]SPARC\b/g, 'an-see spark'], [/\bANSI\b/g, 'an-see'],
-  [/\broll_no\b/g, 'roll number'], [/\b([a-z]+)_ids?\b/g, (m, w) => w + (m.endsWith('s') ? " I D's" : ' I D')], [/\b([a-z]+)_([a-z]+)\b/g, '$1 $2'],
+  [/\bdept_id\b/g, 'department I D'], [/\bemp_id\b/g, 'employee I D'], [/\binst_id\b/g, 'instructor I D'], [/\bacc_no\b/g, 'account number'], [/\broll_no\b/g, 'roll number'], [/\b([a-z]+)_ids?\b/g, (m, w) => w + (m.endsWith('s') ? " I D's" : ' I D')], [/\b([a-z]+)_([a-z]+)\b/g, '$1 $2'],
   [/\b([1-3])-tier\b/gi, (m, d) => ['one', 'two', 'three'][d - 1] + ' tier'], [/\bOODBMS\b/g, 'O O D B M S'], [/\bORDBMS\b/g, 'O R D B M S'],
   [/π/g, ' pi '], [/σ/g, ' sigma '], [/⋈/g, ' join '], [/∪/g, ' union '], [/∩/g, ' intersect '], [/ρ/g, ' rho '],
 ];
@@ -286,7 +289,7 @@ const Narrator = {
       [/ = /g, ' is '], [/ \+ /g, ' plus '], [/ \/ /g, ' or '], [/(\d+) m\b/g, '$1 metres'],
     ];
     rep.forEach(([a, b]) => { t = t.replace(a, b); });
-    ['WLAN', 'LAN', 'WAN', 'MAN', 'PAN', 'CAN', 'SAN', 'GAN', 'ISP', 'ATM', 'HTTPS', 'HTTP', 'TCP', 'UDP', 'IP', 'DNS', 'OSI', 'UPI', 'HR', 'PC', 'USB', 'VPN', 'CDN', 'API', 'SMTP', 'IMAP', 'FTP', 'SSH', 'DHCP', 'ICMP', 'ARP', 'IETF', 'RFC', 'SNMP', 'TLS', 'SSL', 'FCS', 'MTU', 'TTL', 'MSS', 'NAT', 'VPC', 'AWS', 'VLSM', 'OUI', 'NIC', 'NDP', 'IANA', 'APIPA', 'UTP', 'STP', 'LED', 'NAPT', 'CGNAT', 'CGN', 'PAT', 'ONT', 'ONU', 'DSL', 'AP', 'BGP', 'OSPF', 'CPU', 'IGP', 'EGP', 'ARQ', 'DIFS', 'SIFS', 'RTS', 'CTS', 'SFD', 'EIGRP', 'LSA', 'SPF', 'ASN', 'RTT', 'MX', 'NS', 'TXT', 'PTR', 'TC', 'AES', 'RSA', 'MD5', 'DES', 'CSRF', 'JWT', 'XSS', 'AIMD', 'BBR', 'ECN', 'ECE', 'CWR', 'HTML', 'AI', 'SFTP', 'SCP', 'TFTP', 'FTPS', 'SMTPS', 'IMAPS', 'MUA', 'MTA', 'HSTS', 'ID', 'CSSOM', 'CSS', 'URL', 'URLs', 'DMZ', 'ESP', 'AH', 'IKE', 'SQL', 'NIST', 'NGFW', 'WAF', 'OTP', 'MITM', 'DDL', 'DML', 'DCL', 'TCL', 'DQL', 'ER', 'ORM', 'JDBC', 'ODBC', 'CAP', 'OLTP', 'OLAP', 'WAL', 'MVCC', 'ISAM', 'IDs', 'CSV', 'UI', 'PDF', 'XML', 'IMS', 'CGPA', 'UGC', 'IBPS', 'NTA', 'HDFS', 'SSD', 'HDD']
+    ['WLAN', 'LAN', 'WAN', 'MAN', 'PAN', 'CAN', 'SAN', 'GAN', 'ISP', 'ATM', 'HTTPS', 'HTTP', 'TCP', 'UDP', 'IP', 'DNS', 'OSI', 'UPI', 'HR', 'PC', 'USB', 'VPN', 'CDN', 'API', 'SMTP', 'IMAP', 'FTP', 'SSH', 'DHCP', 'ICMP', 'ARP', 'IETF', 'RFC', 'SNMP', 'TLS', 'SSL', 'FCS', 'MTU', 'TTL', 'MSS', 'NAT', 'VPC', 'AWS', 'VLSM', 'OUI', 'NIC', 'NDP', 'IANA', 'APIPA', 'UTP', 'STP', 'LED', 'NAPT', 'CGNAT', 'CGN', 'PAT', 'ONT', 'ONU', 'DSL', 'AP', 'BGP', 'OSPF', 'CPU', 'IGP', 'EGP', 'ARQ', 'DIFS', 'SIFS', 'RTS', 'CTS', 'SFD', 'EIGRP', 'LSA', 'SPF', 'ASN', 'RTT', 'MX', 'NS', 'TXT', 'PTR', 'TC', 'AES', 'RSA', 'MD5', 'DES', 'CSRF', 'JWT', 'XSS', 'AIMD', 'BBR', 'ECN', 'ECE', 'CWR', 'HTML', 'AI', 'SFTP', 'SCP', 'TFTP', 'FTPS', 'SMTPS', 'IMAPS', 'MUA', 'MTA', 'HSTS', 'ID', 'CSSOM', 'CSS', 'URL', 'URLs', 'DMZ', 'ESP', 'AH', 'IKE', 'SQL', 'NIST', 'NGFW', 'WAF', 'OTP', 'MITM', 'DDL', 'DML', 'DCL', 'TCL', 'DQL', 'ER', 'ORM', 'JDBC', 'ODBC', 'CAP', 'OLTP', 'OLAP', 'WAL', 'MVCC', 'ISAM', 'IDs', 'CSV', 'UI', 'PDF', 'XML', 'IMS', 'CGPA', 'UGC', 'IBPS', 'NTA', 'HDFS', 'SSD', 'HDD', 'TCS', 'IFSC']
       .forEach(a => { t = t.replace(new RegExp('\\b' + a + '\\b', 'g'), a.split('').join(' ')); });
     t = t.replace(/\b[A-Z]{4,}\b/g, w => w.toLowerCase());                 // "GOOD MORNING" → "good morning"
     t = t.replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu, ''); // drop emoji

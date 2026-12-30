@@ -15,13 +15,13 @@ const COURSE = {
     { id: 'relational', title: 'Relational Model', icon: '🔑', lessons: [
       { n: 5, id: 'relational-model', title: 'Relational Model: Tables, Tuples, Attributes, Domains', priority: 'must', ready: true, q: 66, keys: 'relation degree cardinality schema' },
       { n: 6, id: 'keys', title: 'Keys: Super, Candidate, Primary, Alternate, Composite', priority: 'must', ready: true, q: 69, keys: 'unique key superkey' },
-      { n: 7, id: 'integrity-constraints', title: 'Foreign Keys and Integrity Constraints', priority: 'must', keys: 'referential integrity cascade set null not null check default' },
+      { n: 7, id: 'integrity-constraints', title: 'Foreign Keys and Integrity Constraints', priority: 'must', ready: true, q: 70, keys: 'referential integrity cascade set null not null check default' },
     ]},
     { id: 'sql-essentials', title: 'SQL Essentials', icon: '🧮', lessons: [
-      { n: 8, id: 'sql-ddl', title: 'SQL DDL: CREATE, ALTER, DROP, TRUNCATE', priority: 'must', keys: 'delete vs truncate vs drop data types char varchar' },
+      { n: 8, id: 'sql-ddl', title: 'SQL DDL: CREATE, ALTER, DROP, TRUNCATE', priority: 'must', ready: true, q: 68, keys: 'delete vs truncate vs drop data types char varchar' },
       { n: 9, id: 'select-where', title: 'SELECT, WHERE, ORDER BY, DISTINCT, LIKE, IN, BETWEEN', priority: 'must', ready: true, q: 67, keys: 'query filter sort wildcard alias' },
-      { n: 10, id: 'null-values', title: 'NULL Values and Three-Valued Logic', priority: 'imp', keys: 'is null coalesce unknown' },
-      { n: 11, id: 'group-by-having', title: 'Aggregates, GROUP BY and HAVING', priority: 'must', keys: 'count sum avg where vs having order of execution' },
+      { n: 10, id: 'null-values', title: 'NULL Values and Three-Valued Logic', priority: 'imp', ready: true, q: 66, keys: 'is null coalesce unknown' },
+      { n: 11, id: 'group-by-having', title: 'Aggregates, GROUP BY and HAVING', priority: 'must', ready: true, q: 70, keys: 'count sum avg where vs having order of execution' },
       { n: 12, id: 'insert-update-delete', title: 'INSERT, UPDATE, DELETE', priority: 'must', keys: 'dml modify rows' },
     ]},
     { id: 'joins-subqueries', title: 'Joins and Subqueries', icon: '🔗', lessons: [
