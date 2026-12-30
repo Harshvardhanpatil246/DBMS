@@ -31,7 +31,7 @@ const COURSE = {
       { n: 16, id: 'classic-sql-queries', title: 'Classic SQL Interview Queries', priority: 'must', ready: true, q: 69, keys: 'second highest salary nth duplicates top n' },
     ]},
     { id: 'advanced-sql', title: 'Advanced SQL', icon: '⚙️', lessons: [
-      { n: 17, id: 'views', title: 'Views and Materialized Views', priority: 'imp', keys: 'virtual table' },
+      { n: 17, id: 'views', title: 'Views and Materialized Views', priority: 'imp', ready: true, q: 65, keys: 'virtual table' },
       { n: 18, id: 'window-functions', title: 'Window Functions: ROW_NUMBER, RANK, DENSE_RANK', priority: 'imp', keys: 'partition by over lag lead' },
       { n: 19, id: 'procedures-triggers', title: 'Stored Procedures, Functions and Triggers', priority: 'must', keys: 'plsql cursor' },
       { n: 20, id: 'sql-in-applications', title: 'SQL in Applications: GRANT, Prepared Statements, SQL Injection', priority: 'imp', keys: 'dcl revoke jdbc orm security' },

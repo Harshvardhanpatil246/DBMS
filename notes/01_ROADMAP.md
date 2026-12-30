@@ -49,7 +49,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 GATE / Govt
 | 15 | Subqueries: Nested, Correlated, EXISTS, ANY, ALL | 🔴 | ✅ Ready |
 | 16 | Classic SQL Interview Queries | 🔴 | ✅ Ready |
 | | **Module 5: Advanced SQL** | | |
-| 17 | Views and Materialized Views | 🟡 | ⬜ |
+| 17 | Views and Materialized Views | 🟡 | ✅ Ready |
 | 18 | Window Functions: ROW_NUMBER, RANK, DENSE_RANK | 🟡 | ⬜ |
 | 19 | Stored Procedures, Functions and Triggers | 🔴 | ⬜ |
 | 20 | SQL in Applications: GRANT, Prepared Statements, SQL Injection | 🟡 | ⬜ |
