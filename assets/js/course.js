@@ -28,7 +28,7 @@ const COURSE = {
       { n: 13, id: 'joins', title: 'Joins: INNER, LEFT, RIGHT, FULL OUTER', priority: 'must', ready: true, q: 70, keys: 'outer join inner join' },
       { n: 14, id: 'self-cross-set-ops', title: 'Self, Cross and Natural Joins, and Set Operations', priority: 'imp', ready: true, q: 70, keys: 'union union all intersect except minus cartesian' },
       { n: 15, id: 'subqueries', title: 'Subqueries: Nested, Correlated, EXISTS, ANY, ALL', priority: 'must', ready: true, q: 64, keys: 'in exists cte with clause' },
-      { n: 16, id: 'classic-sql-queries', title: 'Classic SQL Interview Queries', priority: 'must', keys: 'second highest salary nth duplicates top n' },
+      { n: 16, id: 'classic-sql-queries', title: 'Classic SQL Interview Queries', priority: 'must', ready: true, q: 69, keys: 'second highest salary nth duplicates top n' },
     ]},
     { id: 'advanced-sql', title: 'Advanced SQL', icon: '⚙️', lessons: [
       { n: 17, id: 'views', title: 'Views and Materialized Views', priority: 'imp', keys: 'virtual table' },

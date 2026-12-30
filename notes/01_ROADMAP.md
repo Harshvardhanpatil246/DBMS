@@ -47,7 +47,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 GATE / Govt
 | 13 | Joins: INNER, LEFT, RIGHT, FULL OUTER | 🔴 | ✅ Ready |
 | 14 | Self, Cross and Natural Joins, and Set Operations | 🟡 | ✅ Ready |
 | 15 | Subqueries: Nested, Correlated, EXISTS, ANY, ALL | 🔴 | ✅ Ready |
-| 16 | Classic SQL Interview Queries | 🔴 | ⬜ |
+| 16 | Classic SQL Interview Queries | 🔴 | ✅ Ready |
 | | **Module 5: Advanced SQL** | | |
 | 17 | Views and Materialized Views | 🟡 | ⬜ |
 | 18 | Window Functions: ROW_NUMBER, RANK, DENSE_RANK | 🟡 | ⬜ |

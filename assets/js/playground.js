@@ -29,12 +29,23 @@ function pgSchema() {
   });
 }
 function pgRun(sql) {
+  // Run statement by statement, so every SELECT shows a result (also "0 rows"), and an error keeps the earlier results.
   const out = [];
   try {
-    const before = PG.db.getRowsModified();
-    const res = PG.db.exec(sql);
-    if (!res.length) out.push({ msg: `✅ Done. ${PG.db.getRowsModified() - before > 0 ? 'Rows changed by the last statement: ' + PG.db.getRowsModified() : 'No rows returned.'}` });
-    res.forEach(r => out.push({ cols: r.columns, rows: r.values }));
+    if (typeof PG.db.iterateStatements === 'function') {
+      for (const st of PG.db.iterateStatements(sql)) {
+        const cols = st.getColumnNames();
+        const rows = [];
+        while (st.step()) rows.push(st.get());
+        if (cols.length) out.push({ cols, rows });
+      }
+    } else {
+      PG.db.exec(sql).forEach(r => out.push({ cols: r.columns, rows: r.values }));
+    }
+    if (!out.length) {
+      const n = PG.db.getRowsModified();
+      out.push({ msg: '✅ Done. ' + (n > 0 ? 'Rows affected by the last INSERT, UPDATE or DELETE: ' + n : 'No rows returned.') });
+    }
   } catch (e) {
     out.push({ err: e.message });
   }
