@@ -39,6 +39,7 @@ const DBMS_SAY = [
   [/\bVARCHAR2\b/g, 'var char 2'], [/\bN?VARCHAR\b/g, m => (m[0] === 'N' ? 'N ' : '') + 'var char'], [/\bInnoDB\b/g, 'inno D B'],
   [/\bNVL2\b/g, 'N V L 2'], [/\bNVL\b/g, 'N V L'], [/\bIFNULL\b/g, 'if null'], [/\bISNULL\b/g, 'is null'], [/\bNULLIF\b/g, 'null if'],
   [/\bUPSERTs?\b/gi, m => /s$/i.test(m) ? 'up-serts' : 'up-sert'],
+  [/\bCTEs\b/g, "C T E's"], [/\bCTE\b/g, 'C T E'], [/\b([a-z])\.([a-z_]{2,})\b/g, '$1 dot $2'],
   [/\bAS\b/g, 'as'], [/\bDESC\b/g, 'descending'], [/\bASC\b/g, 'ascending'], [/\bILIKE\b/g, 'I like'], [/\b(IBPS|SBI) SO\b/g, (m, x) => x.split('').join(' ') + ' S O'], [/\bANSI[-/ ]SPARC\b/g, 'an-see spark'], [/\bANSI\b/g, 'an-see'],
   [/\bdept_id\b/g, 'department I D'], [/\bemp_id\b/g, 'employee I D'], [/\binst_id\b/g, 'instructor I D'], [/\bacc_no\b/g, 'account number'], [/\broll_no\b/g, 'roll number'], [/\b([a-z]+)_ids?\b/g, (m, w) => w + (m.endsWith('s') ? " I D's" : ' I D')], [/\b([a-z]+)_([a-z]+)\b/g, '$1 $2'],
   [/\b([1-3])-tier\b/gi, (m, d) => ['one', 'two', 'three'][d - 1] + ' tier'], [/\bOODBMS\b/g, 'O O D B M S'], [/\bORDBMS\b/g, 'O R D B M S'],
